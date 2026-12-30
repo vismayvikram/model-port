@@ -1,0 +1,5 @@
+method,stage,chunks,k,questions,hits,hit_rate,complete_count,complete_coverage,p95_ms,timing_scope
+bge,onnx,1448,5,30,21,0.700000,19,0.633333,21.645285,warm_query_and_ranking
+bm25,onnx,1448,5,30,23,0.766667,20,0.666667,0.236550,warm_query_and_ranking
+e5,onnx,1448,5,30,21,0.700000,17,0.566667,21.269765,warm_query_and_ranking
+terms,onnx,1448,5,30,19,0.633333,16,0.533333,1.111355,warm_query_and_ranking
